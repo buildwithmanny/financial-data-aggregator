@@ -1,0 +1,152 @@
+[
+  {
+    "user_id": "U001",
+    "credit_score": 745,
+    "total_debt": 39837,
+    "monthly_debt_payment": 493
+  },
+  {
+    "user_id": "U002",
+    "credit_score": 595,
+    "total_debt": 5003,
+    "monthly_debt_payment": 1454
+  },
+  {
+    "user_id": "U003",
+    "credit_score": 676,
+    "total_debt": 52663,
+    "monthly_debt_payment": 692
+  },
+  {
+    "user_id": "U004",
+    "credit_score": 600,
+    "total_debt": 58054,
+    "monthly_debt_payment": 576
+  },
+  {
+    "user_id": "U005",
+    "credit_score": 611,
+    "total_debt": 26911,
+    "monthly_debt_payment": 669
+  },
+  {
+    "user_id": "U006",
+    "credit_score": 792,
+    "total_debt": 43660,
+    "monthly_debt_payment": 847
+  },
+  {
+    "user_id": "U007",
+    "credit_score": 643,
+    "total_debt": 26260,
+    "monthly_debt_payment": 827
+  },
+  {
+    "user_id": "U008",
+    "credit_score": 667,
+    "total_debt": 45920,
+    "monthly_debt_payment": 646
+  },
+  {
+    "user_id": "U009",
+    "credit_score": 596,
+    "total_debt": 41920,
+    "monthly_debt_payment": 1400
+  },
+  {
+    "user_id": "U010",
+    "credit_score": 647,
+    "total_debt": 37005,
+    "monthly_debt_payment": 1593
+  },
+  {
+    "user_id": "U011",
+    "credit_score": 685,
+    "total_debt": 12708,
+    "monthly_debt_payment": 1046
+  },
+  {
+    "user_id": "U012",
+    "credit_score": 754,
+    "total_debt": 19691,
+    "monthly_debt_payment": 1410
+  },
+  {
+    "user_id": "U013",
+    "credit_score": 672,
+    "total_debt": 46866,
+    "monthly_debt_payment": 764
+  },
+  {
+    "user_id": "U014",
+    "credit_score": 588,
+    "total_debt": 17010,
+    "monthly_debt_payment": 1783
+  },
+  {
+    "user_id": "U015",
+    "credit_score": 576,
+    "total_debt": 54759,
+    "monthly_debt_payment": 746
+  },
+  {
+    "user_id": "U016",
+    "credit_score": 765,
+    "total_debt": 19546,
+    "monthly_debt_payment": 235
+  },
+  {
+    "user_id": "U017",
+    "credit_score": 668,
+    "total_debt": 61843,
+    "monthly_debt_payment": 1261
+  },
+  {
+    "user_id": "U018",
+    "credit_score": 721,
+    "total_debt": 15934,
+    "monthly_debt_payment": 1442
+  },
+  {
+    "user_id": "U019",
+    "credit_score": 815,
+    "total_debt": 27928,
+    "monthly_debt_payment": 1416
+  },
+  {
+    "user_id": "U020",
+    "credit_score": 794,
+    "total_debt": 11363,
+    "monthly_debt_payment": 642
+  },
+  {
+    "user_id": "U021",
+    "credit_score": 631,
+    "total_debt": 18162,
+    "monthly_debt_payment": 1625
+  },
+  {
+    "user_id": "U022",
+    "credit_score": 694,
+    "total_debt": 50956,
+    "monthly_debt_payment": 1297
+  },
+  {
+    "user_id": "U023",
+    "credit_score": 779,
+    "total_debt": 60839,
+    "monthly_debt_payment": 1295
+  },
+  {
+    "user_id": "U024",
+    "credit_score": 764,
+    "total_debt": 25723,
+    "monthly_debt_payment": 549
+  },
+  {
+    "user_id": "U025",
+    "credit_score": 630,
+    "total_debt": 35392,
+    "monthly_debt_payment": 1110
+  }
+]

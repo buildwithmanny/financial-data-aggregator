@@ -1,0 +1,152 @@
+[
+  {
+    "user_id": "U001",
+    "name": "Customer 1",
+    "monthly_income": 8738,
+    "employment_status": "employed"
+  },
+  {
+    "user_id": "U002",
+    "name": "Customer 2",
+    "monthly_income": 3704,
+    "employment_status": "unemployed"
+  },
+  {
+    "user_id": "U003",
+    "name": "Customer 3",
+    "monthly_income": 5506,
+    "employment_status": "self_employed"
+  },
+  {
+    "user_id": "U004",
+    "name": "Customer 4",
+    "monthly_income": 4643,
+    "employment_status": "employed"
+  },
+  {
+    "user_id": "U005",
+    "name": "Customer 5",
+    "monthly_income": 9043,
+    "employment_status": "employed"
+  },
+  {
+    "user_id": "U006",
+    "name": "Customer 6",
+    "monthly_income": 8337,
+    "employment_status": "student"
+  },
+  {
+    "user_id": "U007",
+    "name": "Customer 7",
+    "monthly_income": 3760,
+    "employment_status": "employed"
+  },
+  {
+    "user_id": "U008",
+    "name": "Customer 8",
+    "monthly_income": 4267,
+    "employment_status": "self_employed"
+  },
+  {
+    "user_id": "U009",
+    "name": "Customer 9",
+    "monthly_income": 5405,
+    "employment_status": "employed"
+  },
+  {
+    "user_id": "U010",
+    "name": "Customer 10",
+    "monthly_income": 8097,
+    "employment_status": "self_employed"
+  },
+  {
+    "user_id": "U011",
+    "name": "Customer 11",
+    "monthly_income": 9365,
+    "employment_status": "student"
+  },
+  {
+    "user_id": "U012",
+    "name": "Customer 12",
+    "monthly_income": 5305,
+    "employment_status": "student"
+  },
+  {
+    "user_id": "U013",
+    "name": "Customer 13",
+    "monthly_income": 8327,
+    "employment_status": "unemployed"
+  },
+  {
+    "user_id": "U014",
+    "name": "Customer 14",
+    "monthly_income": 3553,
+    "employment_status": "self_employed"
+  },
+  {
+    "user_id": "U015",
+    "name": "Customer 15",
+    "monthly_income": 9219,
+    "employment_status": "student"
+  },
+  {
+    "user_id": "U016",
+    "name": "Customer 16",
+    "monthly_income": 6287,
+    "employment_status": "unemployed"
+  },
+  {
+    "user_id": "U017",
+    "name": "Customer 17",
+    "monthly_income": 4773,
+    "employment_status": "self_employed"
+  },
+  {
+    "user_id": "U018",
+    "name": "Customer 18",
+    "monthly_income": 6257,
+    "employment_status": "employed"
+  },
+  {
+    "user_id": "U019",
+    "name": "Customer 19",
+    "monthly_income": 4259,
+    "employment_status": "student"
+  },
+  {
+    "user_id": "U020",
+    "name": "Customer 20",
+    "monthly_income": 4292,
+    "employment_status": "unemployed"
+  },
+  {
+    "user_id": "U021",
+    "name": "Customer 21",
+    "monthly_income": 6317,
+    "employment_status": "unemployed"
+  },
+  {
+    "user_id": "U022",
+    "name": "Customer 22",
+    "monthly_income": 3855,
+    "employment_status": "student"
+  },
+  {
+    "user_id": "U023",
+    "name": "Customer 23",
+    "monthly_income": 7892,
+    "employment_status": "employed"
+  },
+  {
+    "user_id": "U024",
+    "name": "Customer 24",
+    "monthly_income": 6600,
+    "employment_status": "employed"
+  },
+  {
+    "user_id": "U025",
+    "name": "Customer 25",
+    "monthly_income": 8022,
+    "employment_status": "unemployed"
+  }
+]

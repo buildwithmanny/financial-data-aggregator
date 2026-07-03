@@ -1,0 +1,15 @@
+{
+  "summary": {
+    "total_customers": 25,
+    "valid_profiles": 25,
+    "invalid_profiles": 0,
+    "total_transactions": 150,
+    "total_credit_profiles": 25,
+    "total_user_profiles": 25
+  },
+  "validation_errors": {
+    "transaction_errors": [],
+    "credit_profile_errors": [],
+    "user_profile_errors": []
+  }
+}

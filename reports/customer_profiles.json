@@ -1,0 +1,1701 @@
+[
+  {
+    "user_id": "U001",
+    "name": "Customer 1",
+    "employment_status": "employed",
+    "monthly_income": 8738,
+    "credit_score": 745,
+    "total_debt": 39837,
+    "monthly_debt_payment": 493,
+    "transactions": [
+      {
+        "transaction_id": "T0011",
+        "user_id": "U001",
+        "date": "2026-06-27",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "5145.49",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0019",
+        "user_id": "U001",
+        "date": "2026-06-01",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "3442.2",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0030",
+        "user_id": "U001",
+        "date": "2026-06-28",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "5131.83",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0109",
+        "user_id": "U001",
+        "date": "2026-06-16",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "1692.72",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0125",
+        "user_id": "U001",
+        "date": "2026-06-24",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "928.06",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0137",
+        "user_id": "U001",
+        "date": "2026-06-06",
+        "merchant": "Trader Joes",
+        "category": "groceries",
+        "amount": "1037.98",
+        "type": "debit"
+      }
+    ],
+    "monthly_spending": 1037.98,
+    "debt_to_income_ratio": 0.056,
+    "risk_score": "low"
+  },
+  {
+    "user_id": "U002",
+    "name": "Customer 2",
+    "employment_status": "unemployed",
+    "monthly_income": 3704,
+    "credit_score": 595,
+    "total_debt": 5003,
+    "monthly_debt_payment": 1454,
+    "transactions": [
+      {
+        "transaction_id": "T0036",
+        "user_id": "U002",
+        "date": "2026-06-02",
+        "merchant": "Rent",
+        "category": "gas",
+        "amount": "1111.24",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0108",
+        "user_id": "U002",
+        "date": "2026-06-07",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "5248.06",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0116",
+        "user_id": "U002",
+        "date": "2026-06-03",
+        "merchant": "Trader Joes",
+        "category": "subscription",
+        "amount": "1176.71",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0138",
+        "user_id": "U002",
+        "date": "2026-06-27",
+        "merchant": "Amazon",
+        "category": "groceries",
+        "amount": "2070.93",
+        "type": "debit"
+      }
+    ],
+    "monthly_spending": 4358.88,
+    "debt_to_income_ratio": 0.393,
+    "risk_score": "high"
+  },
+  {
+    "user_id": "U003",
+    "name": "Customer 3",
+    "employment_status": "self_employed",
+    "monthly_income": 5506,
+    "credit_score": 676,
+    "total_debt": 52663,
+    "monthly_debt_payment": 692,
+    "transactions": [
+      {
+        "transaction_id": "T0001",
+        "user_id": "U003",
+        "date": "2026-06-05",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "4805.51",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0013",
+        "user_id": "U003",
+        "date": "2026-06-27",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "4159.54",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0014",
+        "user_id": "U003",
+        "date": "2026-06-16",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "1141.96",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0020",
+        "user_id": "U003",
+        "date": "2026-06-02",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "1644.71",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0067",
+        "user_id": "U003",
+        "date": "2026-06-22",
+        "merchant": "Shell",
+        "category": "gas",
+        "amount": "779.01",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0093",
+        "user_id": "U003",
+        "date": "2026-06-13",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "1254.15",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0139",
+        "user_id": "U003",
+        "date": "2026-06-05",
+        "merchant": "Target",
+        "category": "gas",
+        "amount": "1086.92",
+        "type": "debit"
+      }
+    ],
+    "monthly_spending": 1865.93,
+    "debt_to_income_ratio": 0.126,
+    "risk_score": "medium"
+  },
+  {
+    "user_id": "U004",
+    "name": "Customer 4",
+    "employment_status": "employed",
+    "monthly_income": 4643,
+    "credit_score": 600,
+    "total_debt": 58054,
+    "monthly_debt_payment": 576,
+    "transactions": [],
+    "monthly_spending": 0,
+    "debt_to_income_ratio": 0.124,
+    "risk_score": "high"
+  },
+  {
+    "user_id": "U005",
+    "name": "Customer 5",
+    "employment_status": "employed",
+    "monthly_income": 9043,
+    "credit_score": 611,
+    "total_debt": 26911,
+    "monthly_debt_payment": 669,
+    "transactions": [
+      {
+        "transaction_id": "T0056",
+        "user_id": "U005",
+        "date": "2026-06-19",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "4672.98",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0088",
+        "user_id": "U005",
+        "date": "2026-06-25",
+        "merchant": "Trader Joes",
+        "category": "gas",
+        "amount": "1472.0",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0103",
+        "user_id": "U005",
+        "date": "2026-06-11",
+        "merchant": "Shell",
+        "category": "debt_payment",
+        "amount": "407.99",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0140",
+        "user_id": "U005",
+        "date": "2026-06-18",
+        "merchant": "Amazon",
+        "category": "rent",
+        "amount": "196.55",
+        "type": "debit"
+      }
+    ],
+    "monthly_spending": 2076.54,
+    "debt_to_income_ratio": 0.074,
+    "risk_score": "high"
+  },
+  {
+    "user_id": "U006",
+    "name": "Customer 6",
+    "employment_status": "student",
+    "monthly_income": 8337,
+    "credit_score": 792,
+    "total_debt": 43660,
+    "monthly_debt_payment": 847,
+    "transactions": [
+      {
+        "transaction_id": "T0061",
+        "user_id": "U006",
+        "date": "2026-06-01",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "4907.08",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0062",
+        "user_id": "U006",
+        "date": "2026-06-09",
+        "merchant": "Chase",
+        "category": "groceries",
+        "amount": "1723.43",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0063",
+        "user_id": "U006",
+        "date": "2026-06-02",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "2412.71",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0087",
+        "user_id": "U006",
+        "date": "2026-06-15",
+        "merchant": "Amazon",
+        "category": "rent",
+        "amount": "119.98",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0112",
+        "user_id": "U006",
+        "date": "2026-06-19",
+        "merchant": "Capital One",
+        "category": "shopping",
+        "amount": "246.74",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0119",
+        "user_id": "U006",
+        "date": "2026-06-15",
+        "merchant": "Netflix",
+        "category": "gas",
+        "amount": "1358.85",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0146",
+        "user_id": "U006",
+        "date": "2026-06-03",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "1369.07",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0147",
+        "user_id": "U006",
+        "date": "2026-06-23",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "2542.59",
+        "type": "credit"
+      }
+    ],
+    "monthly_spending": 3449.0,
+    "debt_to_income_ratio": 0.102,
+    "risk_score": "low"
+  },
+  {
+    "user_id": "U007",
+    "name": "Customer 7",
+    "employment_status": "employed",
+    "monthly_income": 3760,
+    "credit_score": 643,
+    "total_debt": 26260,
+    "monthly_debt_payment": 827,
+    "transactions": [
+      {
+        "transaction_id": "T0032",
+        "user_id": "U007",
+        "date": "2026-06-01",
+        "merchant": "Shell",
+        "category": "rent",
+        "amount": "1986.35",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0051",
+        "user_id": "U007",
+        "date": "2026-06-17",
+        "merchant": "Capital One",
+        "category": "subscription",
+        "amount": "455.88",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0082",
+        "user_id": "U007",
+        "date": "2026-06-08",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "622.13",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0096",
+        "user_id": "U007",
+        "date": "2026-06-28",
+        "merchant": "Target",
+        "category": "gas",
+        "amount": "862.95",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0104",
+        "user_id": "U007",
+        "date": "2026-06-25",
+        "merchant": "Capital One",
+        "category": "groceries",
+        "amount": "725.79",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0134",
+        "user_id": "U007",
+        "date": "2026-06-01",
+        "merchant": "Capital One",
+        "category": "rent",
+        "amount": "508.19",
+        "type": "debit"
+      }
+    ],
+    "monthly_spending": 4539.16,
+    "debt_to_income_ratio": 0.22,
+    "risk_score": "high"
+  },
+  {
+    "user_id": "U008",
+    "name": "Customer 8",
+    "employment_status": "self_employed",
+    "monthly_income": 4267,
+    "credit_score": 667,
+    "total_debt": 45920,
+    "monthly_debt_payment": 646,
+    "transactions": [
+      {
+        "transaction_id": "T0028",
+        "user_id": "U008",
+        "date": "2026-06-28",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "2715.65",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0031",
+        "user_id": "U008",
+        "date": "2026-06-16",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "2532.07",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0040",
+        "user_id": "U008",
+        "date": "2026-06-14",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "3596.91",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0099",
+        "user_id": "U008",
+        "date": "2026-06-11",
+        "merchant": "Shell",
+        "category": "shopping",
+        "amount": "964.48",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0107",
+        "user_id": "U008",
+        "date": "2026-06-21",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "4406.17",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0128",
+        "user_id": "U008",
+        "date": "2026-06-16",
+        "merchant": "Trader Joes",
+        "category": "debt_payment",
+        "amount": "1525.01",
+        "type": "debit"
+      }
+    ],
+    "monthly_spending": 2489.49,
+    "debt_to_income_ratio": 0.151,
+    "risk_score": "medium"
+  },
+  {
+    "user_id": "U009",
+    "name": "Customer 9",
+    "employment_status": "employed",
+    "monthly_income": 5405,
+    "credit_score": 596,
+    "total_debt": 41920,
+    "monthly_debt_payment": 1400,
+    "transactions": [
+      {
+        "transaction_id": "T0042",
+        "user_id": "U009",
+        "date": "2026-06-15",
+        "merchant": "Capital One",
+        "category": "subscription",
+        "amount": "296.62",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0049",
+        "user_id": "U009",
+        "date": "2026-06-24",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "4948.56",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0054",
+        "user_id": "U009",
+        "date": "2026-06-18",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "4206.15",
+        "type": "credit"
+      }
+    ],
+    "monthly_spending": 296.62,
+    "debt_to_income_ratio": 0.259,
+    "risk_score": "high"
+  },
+  {
+    "user_id": "U010",
+    "name": "Customer 10",
+    "employment_status": "self_employed",
+    "monthly_income": 8097,
+    "credit_score": 647,
+    "total_debt": 37005,
+    "monthly_debt_payment": 1593,
+    "transactions": [
+      {
+        "transaction_id": "T0012",
+        "user_id": "U010",
+        "date": "2026-06-19",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "789.63",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0017",
+        "user_id": "U010",
+        "date": "2026-06-15",
+        "merchant": "Trader Joes",
+        "category": "subscription",
+        "amount": "2189.38",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0048",
+        "user_id": "U010",
+        "date": "2026-06-05",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "5194.65",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0058",
+        "user_id": "U010",
+        "date": "2026-06-07",
+        "merchant": "Trader Joes",
+        "category": "shopping",
+        "amount": "1978.77",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0075",
+        "user_id": "U010",
+        "date": "2026-06-23",
+        "merchant": "Shell",
+        "category": "debt_payment",
+        "amount": "1470.5",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0076",
+        "user_id": "U010",
+        "date": "2026-06-22",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "1459.2",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0115",
+        "user_id": "U010",
+        "date": "2026-06-19",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "4481.14",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0149",
+        "user_id": "U010",
+        "date": "2026-06-26",
+        "merchant": "Capital One",
+        "category": "rent",
+        "amount": "165.88",
+        "type": "debit"
+      }
+    ],
+    "monthly_spending": 5804.53,
+    "debt_to_income_ratio": 0.197,
+    "risk_score": "high"
+  },
+  {
+    "user_id": "U011",
+    "name": "Customer 11",
+    "employment_status": "student",
+    "monthly_income": 9365,
+    "credit_score": 685,
+    "total_debt": 12708,
+    "monthly_debt_payment": 1046,
+    "transactions": [
+      {
+        "transaction_id": "T0021",
+        "user_id": "U011",
+        "date": "2026-06-09",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "3070.78",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0026",
+        "user_id": "U011",
+        "date": "2026-06-07",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "1743.28",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0043",
+        "user_id": "U011",
+        "date": "2026-06-20",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "546.58",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0124",
+        "user_id": "U011",
+        "date": "2026-06-18",
+        "merchant": "Capital One",
+        "category": "subscription",
+        "amount": "1937.9",
+        "type": "debit"
+      }
+    ],
+    "monthly_spending": 1937.9,
+    "debt_to_income_ratio": 0.112,
+    "risk_score": "medium"
+  },
+  {
+    "user_id": "U012",
+    "name": "Customer 12",
+    "employment_status": "student",
+    "monthly_income": 5305,
+    "credit_score": 754,
+    "total_debt": 19691,
+    "monthly_debt_payment": 1410,
+    "transactions": [
+      {
+        "transaction_id": "T0009",
+        "user_id": "U012",
+        "date": "2026-06-25",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "3196.9",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0046",
+        "user_id": "U012",
+        "date": "2026-06-20",
+        "merchant": "Capital One",
+        "category": "gas",
+        "amount": "355.47",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0065",
+        "user_id": "U012",
+        "date": "2026-06-01",
+        "merchant": "Chase",
+        "category": "rent",
+        "amount": "1806.97",
+        "type": "debit"
+      }
+    ],
+    "monthly_spending": 2162.44,
+    "debt_to_income_ratio": 0.266,
+    "risk_score": "medium"
+  },
+  {
+    "user_id": "U013",
+    "name": "Customer 13",
+    "employment_status": "unemployed",
+    "monthly_income": 8327,
+    "credit_score": 672,
+    "total_debt": 46866,
+    "monthly_debt_payment": 764,
+    "transactions": [
+      {
+        "transaction_id": "T0033",
+        "user_id": "U013",
+        "date": "2026-06-14",
+        "merchant": "Capital One",
+        "category": "groceries",
+        "amount": "2039.07",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0039",
+        "user_id": "U013",
+        "date": "2026-06-19",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "5207.98",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0077",
+        "user_id": "U013",
+        "date": "2026-06-10",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "3577.57",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0078",
+        "user_id": "U013",
+        "date": "2026-06-07",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "2019.37",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0098",
+        "user_id": "U013",
+        "date": "2026-06-16",
+        "merchant": "Chase",
+        "category": "subscription",
+        "amount": "1188.7",
+        "type": "debit"
+      }
+    ],
+    "monthly_spending": 3227.77,
+    "debt_to_income_ratio": 0.092,
+    "risk_score": "medium"
+  },
+  {
+    "user_id": "U014",
+    "name": "Customer 14",
+    "employment_status": "self_employed",
+    "monthly_income": 3553,
+    "credit_score": 588,
+    "total_debt": 17010,
+    "monthly_debt_payment": 1783,
+    "transactions": [
+      {
+        "transaction_id": "T0006",
+        "user_id": "U014",
+        "date": "2026-06-24",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "2768.62",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0024",
+        "user_id": "U014",
+        "date": "2026-06-22",
+        "merchant": "Target",
+        "category": "subscription",
+        "amount": "1032.78",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0053",
+        "user_id": "U014",
+        "date": "2026-06-21",
+        "merchant": "Rent",
+        "category": "debt_payment",
+        "amount": "106.55",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0072",
+        "user_id": "U014",
+        "date": "2026-06-26",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "3099.6",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0079",
+        "user_id": "U014",
+        "date": "2026-06-17",
+        "merchant": "Chase",
+        "category": "groceries",
+        "amount": "1028.32",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0095",
+        "user_id": "U014",
+        "date": "2026-06-02",
+        "merchant": "Shell",
+        "category": "groceries",
+        "amount": "734.63",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0105",
+        "user_id": "U014",
+        "date": "2026-06-24",
+        "merchant": "Target",
+        "category": "groceries",
+        "amount": "1838.45",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0118",
+        "user_id": "U014",
+        "date": "2026-06-14",
+        "merchant": "Rent",
+        "category": "groceries",
+        "amount": "1401.93",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0120",
+        "user_id": "U014",
+        "date": "2026-06-09",
+        "merchant": "Amazon",
+        "category": "rent",
+        "amount": "715.85",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0126",
+        "user_id": "U014",
+        "date": "2026-06-21",
+        "merchant": "Netflix",
+        "category": "rent",
+        "amount": "1225.84",
+        "type": "debit"
+      }
+    ],
+    "monthly_spending": 8084.35,
+    "debt_to_income_ratio": 0.502,
+    "risk_score": "high"
+  },
+  {
+    "user_id": "U015",
+    "name": "Customer 15",
+    "employment_status": "student",
+    "monthly_income": 9219,
+    "credit_score": 576,
+    "total_debt": 54759,
+    "monthly_debt_payment": 746,
+    "transactions": [
+      {
+        "transaction_id": "T0004",
+        "user_id": "U015",
+        "date": "2026-06-22",
+        "merchant": "Amazon",
+        "category": "shopping",
+        "amount": "2136.66",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0089",
+        "user_id": "U015",
+        "date": "2026-06-06",
+        "merchant": "Netflix",
+        "category": "gas",
+        "amount": "1828.95",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0111",
+        "user_id": "U015",
+        "date": "2026-06-25",
+        "merchant": "Amazon",
+        "category": "rent",
+        "amount": "1689.51",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0121",
+        "user_id": "U015",
+        "date": "2026-06-19",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "4252.38",
+        "type": "credit"
+      }
+    ],
+    "monthly_spending": 5655.12,
+    "debt_to_income_ratio": 0.081,
+    "risk_score": "high"
+  },
+  {
+    "user_id": "U016",
+    "name": "Customer 16",
+    "employment_status": "unemployed",
+    "monthly_income": 6287,
+    "credit_score": 765,
+    "total_debt": 19546,
+    "monthly_debt_payment": 235,
+    "transactions": [
+      {
+        "transaction_id": "T0023",
+        "user_id": "U016",
+        "date": "2026-06-12",
+        "merchant": "Shell",
+        "category": "shopping",
+        "amount": "427.0",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0052",
+        "user_id": "U016",
+        "date": "2026-06-21",
+        "merchant": "Amazon",
+        "category": "shopping",
+        "amount": "1992.69",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0064",
+        "user_id": "U016",
+        "date": "2026-06-15",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "1497.86",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0080",
+        "user_id": "U016",
+        "date": "2026-06-10",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "3794.25",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0083",
+        "user_id": "U016",
+        "date": "2026-06-21",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "2777.08",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0085",
+        "user_id": "U016",
+        "date": "2026-06-25",
+        "merchant": "Target",
+        "category": "subscription",
+        "amount": "544.33",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0123",
+        "user_id": "U016",
+        "date": "2026-06-09",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "2274.12",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0133",
+        "user_id": "U016",
+        "date": "2026-06-04",
+        "merchant": "Capital One",
+        "category": "gas",
+        "amount": "1596.84",
+        "type": "debit"
+      }
+    ],
+    "monthly_spending": 4560.86,
+    "debt_to_income_ratio": 0.037,
+    "risk_score": "low"
+  },
+  {
+    "user_id": "U017",
+    "name": "Customer 17",
+    "employment_status": "self_employed",
+    "monthly_income": 4773,
+    "credit_score": 668,
+    "total_debt": 61843,
+    "monthly_debt_payment": 1261,
+    "transactions": [
+      {
+        "transaction_id": "T0010",
+        "user_id": "U017",
+        "date": "2026-06-16",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "3494.72",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0018",
+        "user_id": "U017",
+        "date": "2026-06-11",
+        "merchant": "Amazon",
+        "category": "rent",
+        "amount": "275.0",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0037",
+        "user_id": "U017",
+        "date": "2026-06-03",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "4756.71",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0045",
+        "user_id": "U017",
+        "date": "2026-06-08",
+        "merchant": "Amazon",
+        "category": "debt_payment",
+        "amount": "300.08",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0081",
+        "user_id": "U017",
+        "date": "2026-06-08",
+        "merchant": "Capital One",
+        "category": "rent",
+        "amount": "214.52",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0117",
+        "user_id": "U017",
+        "date": "2026-06-04",
+        "merchant": "Netflix",
+        "category": "groceries",
+        "amount": "37.71",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0142",
+        "user_id": "U017",
+        "date": "2026-06-28",
+        "merchant": "Capital One",
+        "category": "groceries",
+        "amount": "996.63",
+        "type": "debit"
+      }
+    ],
+    "monthly_spending": 1823.94,
+    "debt_to_income_ratio": 0.264,
+    "risk_score": "medium"
+  },
+  {
+    "user_id": "U018",
+    "name": "Customer 18",
+    "employment_status": "employed",
+    "monthly_income": 6257,
+    "credit_score": 721,
+    "total_debt": 15934,
+    "monthly_debt_payment": 1442,
+    "transactions": [
+      {
+        "transaction_id": "T0005",
+        "user_id": "U018",
+        "date": "2026-06-10",
+        "merchant": "Amazon",
+        "category": "debt_payment",
+        "amount": "1693.23",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0015",
+        "user_id": "U018",
+        "date": "2026-06-28",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "1825.28",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0027",
+        "user_id": "U018",
+        "date": "2026-06-15",
+        "merchant": "Capital One",
+        "category": "rent",
+        "amount": "317.0",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0029",
+        "user_id": "U018",
+        "date": "2026-06-18",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "752.94",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0050",
+        "user_id": "U018",
+        "date": "2026-06-20",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "1861.74",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0057",
+        "user_id": "U018",
+        "date": "2026-06-02",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "2648.93",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0068",
+        "user_id": "U018",
+        "date": "2026-06-06",
+        "merchant": "Capital One",
+        "category": "shopping",
+        "amount": "2066.93",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0073",
+        "user_id": "U018",
+        "date": "2026-06-03",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "2321.11",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0101",
+        "user_id": "U018",
+        "date": "2026-06-19",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "5034.64",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0106",
+        "user_id": "U018",
+        "date": "2026-06-12",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "5499.54",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0129",
+        "user_id": "U018",
+        "date": "2026-06-12",
+        "merchant": "Trader Joes",
+        "category": "subscription",
+        "amount": "941.85",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0132",
+        "user_id": "U018",
+        "date": "2026-06-24",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "1457.7",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0136",
+        "user_id": "U018",
+        "date": "2026-06-04",
+        "merchant": "Netflix",
+        "category": "rent",
+        "amount": "1537.34",
+        "type": "debit"
+      }
+    ],
+    "monthly_spending": 6556.35,
+    "debt_to_income_ratio": 0.23,
+    "risk_score": "medium"
+  },
+  {
+    "user_id": "U019",
+    "name": "Customer 19",
+    "employment_status": "student",
+    "monthly_income": 4259,
+    "credit_score": 815,
+    "total_debt": 27928,
+    "monthly_debt_payment": 1416,
+    "transactions": [
+      {
+        "transaction_id": "T0035",
+        "user_id": "U019",
+        "date": "2026-06-02",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "4239.88",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0044",
+        "user_id": "U019",
+        "date": "2026-06-07",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "866.3",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0069",
+        "user_id": "U019",
+        "date": "2026-06-12",
+        "merchant": "Shell",
+        "category": "gas",
+        "amount": "93.78",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0071",
+        "user_id": "U019",
+        "date": "2026-06-23",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "1773.61",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0084",
+        "user_id": "U019",
+        "date": "2026-06-13",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "4091.73",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0102",
+        "user_id": "U019",
+        "date": "2026-06-14",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "919.74",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0114",
+        "user_id": "U019",
+        "date": "2026-06-25",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "1009.51",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0143",
+        "user_id": "U019",
+        "date": "2026-06-20",
+        "merchant": "Target",
+        "category": "gas",
+        "amount": "678.78",
+        "type": "debit"
+      }
+    ],
+    "monthly_spending": 772.56,
+    "debt_to_income_ratio": 0.332,
+    "risk_score": "medium"
+  },
+  {
+    "user_id": "U020",
+    "name": "Customer 20",
+    "employment_status": "unemployed",
+    "monthly_income": 4292,
+    "credit_score": 794,
+    "total_debt": 11363,
+    "monthly_debt_payment": 642,
+    "transactions": [
+      {
+        "transaction_id": "T0003",
+        "user_id": "U020",
+        "date": "2026-06-20",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "2423.84",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0016",
+        "user_id": "U020",
+        "date": "2026-06-23",
+        "merchant": "Chase",
+        "category": "gas",
+        "amount": "2121.95",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0038",
+        "user_id": "U020",
+        "date": "2026-06-08",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "3876.06",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0122",
+        "user_id": "U020",
+        "date": "2026-06-06",
+        "merchant": "Trader Joes",
+        "category": "groceries",
+        "amount": "746.71",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0148",
+        "user_id": "U020",
+        "date": "2026-06-23",
+        "merchant": "Capital One",
+        "category": "rent",
+        "amount": "647.86",
+        "type": "debit"
+      }
+    ],
+    "monthly_spending": 3516.52,
+    "debt_to_income_ratio": 0.15,
+    "risk_score": "low"
+  },
+  {
+    "user_id": "U021",
+    "name": "Customer 21",
+    "employment_status": "unemployed",
+    "monthly_income": 6317,
+    "credit_score": 631,
+    "total_debt": 18162,
+    "monthly_debt_payment": 1625,
+    "transactions": [
+      {
+        "transaction_id": "T0002",
+        "user_id": "U021",
+        "date": "2026-06-14",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "4460.4",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0008",
+        "user_id": "U021",
+        "date": "2026-06-05",
+        "merchant": "Chase",
+        "category": "gas",
+        "amount": "1853.26",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0025",
+        "user_id": "U021",
+        "date": "2026-06-24",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "803.06",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0047",
+        "user_id": "U021",
+        "date": "2026-06-18",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "3839.32",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0145",
+        "user_id": "U021",
+        "date": "2026-06-03",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "1823.23",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0150",
+        "user_id": "U021",
+        "date": "2026-06-18",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "2625.69",
+        "type": "credit"
+      }
+    ],
+    "monthly_spending": 1853.26,
+    "debt_to_income_ratio": 0.257,
+    "risk_score": "high"
+  },
+  {
+    "user_id": "U022",
+    "name": "Customer 22",
+    "employment_status": "student",
+    "monthly_income": 3855,
+    "credit_score": 694,
+    "total_debt": 50956,
+    "monthly_debt_payment": 1297,
+    "transactions": [
+      {
+        "transaction_id": "T0022",
+        "user_id": "U022",
+        "date": "2026-06-08",
+        "merchant": "Netflix",
+        "category": "rent",
+        "amount": "479.18",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0041",
+        "user_id": "U022",
+        "date": "2026-06-08",
+        "merchant": "Trader Joes",
+        "category": "rent",
+        "amount": "2057.01",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0059",
+        "user_id": "U022",
+        "date": "2026-06-12",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "3834.67",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0066",
+        "user_id": "U022",
+        "date": "2026-06-09",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "2492.33",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0074",
+        "user_id": "U022",
+        "date": "2026-06-24",
+        "merchant": "Amazon",
+        "category": "subscription",
+        "amount": "1374.71",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0100",
+        "user_id": "U022",
+        "date": "2026-06-20",
+        "merchant": "Rent",
+        "category": "groceries",
+        "amount": "1595.96",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0110",
+        "user_id": "U022",
+        "date": "2026-06-07",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "3319.85",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0113",
+        "user_id": "U022",
+        "date": "2026-06-03",
+        "merchant": "Chase",
+        "category": "subscription",
+        "amount": "878.67",
+        "type": "debit"
+      }
+    ],
+    "monthly_spending": 6385.53,
+    "debt_to_income_ratio": 0.336,
+    "risk_score": "medium"
+  },
+  {
+    "user_id": "U023",
+    "name": "Customer 23",
+    "employment_status": "employed",
+    "monthly_income": 7892,
+    "credit_score": 779,
+    "total_debt": 60839,
+    "monthly_debt_payment": 1295,
+    "transactions": [
+      {
+        "transaction_id": "T0034",
+        "user_id": "U023",
+        "date": "2026-06-02",
+        "merchant": "Chase",
+        "category": "debt_payment",
+        "amount": "349.01",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0055",
+        "user_id": "U023",
+        "date": "2026-06-23",
+        "merchant": "Amazon",
+        "category": "shopping",
+        "amount": "1238.39",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0092",
+        "user_id": "U023",
+        "date": "2026-06-18",
+        "merchant": "Trader Joes",
+        "category": "debt_payment",
+        "amount": "523.54",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0094",
+        "user_id": "U023",
+        "date": "2026-06-03",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "4032.1",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0127",
+        "user_id": "U023",
+        "date": "2026-06-10",
+        "merchant": "Amazon",
+        "category": "shopping",
+        "amount": "991.5",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0130",
+        "user_id": "U023",
+        "date": "2026-06-04",
+        "merchant": "Chase",
+        "category": "debt_payment",
+        "amount": "603.31",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0135",
+        "user_id": "U023",
+        "date": "2026-06-02",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "1871.56",
+        "type": "credit"
+      }
+    ],
+    "monthly_spending": 3705.75,
+    "debt_to_income_ratio": 0.164,
+    "risk_score": "low"
+  },
+  {
+    "user_id": "U024",
+    "name": "Customer 24",
+    "employment_status": "employed",
+    "monthly_income": 6600,
+    "credit_score": 764,
+    "total_debt": 25723,
+    "monthly_debt_payment": 549,
+    "transactions": [
+      {
+        "transaction_id": "T0007",
+        "user_id": "U024",
+        "date": "2026-06-28",
+        "merchant": "Amazon",
+        "category": "rent",
+        "amount": "2138.43",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0070",
+        "user_id": "U024",
+        "date": "2026-06-13",
+        "merchant": "Amazon",
+        "category": "gas",
+        "amount": "965.7",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0090",
+        "user_id": "U024",
+        "date": "2026-06-25",
+        "merchant": "Capital One",
+        "category": "rent",
+        "amount": "995.65",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0131",
+        "user_id": "U024",
+        "date": "2026-06-24",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "2077.74",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0144",
+        "user_id": "U024",
+        "date": "2026-06-07",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "5237.95",
+        "type": "credit"
+      }
+    ],
+    "monthly_spending": 4099.78,
+    "debt_to_income_ratio": 0.083,
+    "risk_score": "low"
+  },
+  {
+    "user_id": "U025",
+    "name": "Customer 25",
+    "employment_status": "unemployed",
+    "monthly_income": 8022,
+    "credit_score": 630,
+    "total_debt": 35392,
+    "monthly_debt_payment": 1110,
+    "transactions": [
+      {
+        "transaction_id": "T0060",
+        "user_id": "U025",
+        "date": "2026-06-08",
+        "merchant": "Rent",
+        "category": "subscription",
+        "amount": "2142.7",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0086",
+        "user_id": "U025",
+        "date": "2026-06-08",
+        "merchant": "Employer",
+        "category": "payroll",
+        "amount": "4392.1",
+        "type": "credit"
+      },
+      {
+        "transaction_id": "T0091",
+        "user_id": "U025",
+        "date": "2026-06-03",
+        "merchant": "Netflix",
+        "category": "debt_payment",
+        "amount": "1382.58",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0097",
+        "user_id": "U025",
+        "date": "2026-06-25",
+        "merchant": "Capital One",
+        "category": "debt_payment",
+        "amount": "1054.59",
+        "type": "debit"
+      },
+      {
+        "transaction_id": "T0141",
+        "user_id": "U025",
+        "date": "2026-06-25",
+        "merchant": "Chase",
+        "category": "gas",
+        "amount": "1337.84",
+        "type": "debit"
+      }
+    ],
+    "monthly_spending": 5917.71,
+    "debt_to_income_ratio": 0.138,
+    "risk_score": "high"
+  }
+]

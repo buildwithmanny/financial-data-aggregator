@@ -1,0 +1,151 @@
+transaction_id,user_id,date,merchant,category,amount,type
+T0001,U003,2026-06-05,Employer,payroll,4805.51,credit
+T0002,U021,2026-06-14,Employer,payroll,4460.4,credit
+T0003,U020,2026-06-20,Employer,payroll,2423.84,credit
+T0004,U015,2026-06-22,Amazon,shopping,2136.66,debit
+T0005,U018,2026-06-10,Amazon,debt_payment,1693.23,debit
+T0006,U014,2026-06-24,Employer,payroll,2768.62,credit
+T0007,U024,2026-06-28,Amazon,rent,2138.43,debit
+T0008,U021,2026-06-05,Chase,gas,1853.26,debit
+T0009,U012,2026-06-25,Employer,payroll,3196.9,credit
+T0010,U017,2026-06-16,Employer,payroll,3494.72,credit
+T0011,U001,2026-06-27,Employer,payroll,5145.49,credit
+T0012,U010,2026-06-19,Employer,payroll,789.63,credit
+T0013,U003,2026-06-27,Employer,payroll,4159.54,credit
+T0014,U003,2026-06-16,Employer,payroll,1141.96,credit
+T0015,U018,2026-06-28,Employer,payroll,1825.28,credit
+T0016,U020,2026-06-23,Chase,gas,2121.95,debit
+T0017,U010,2026-06-15,Trader Joes,subscription,2189.38,debit
+T0018,U017,2026-06-11,Amazon,rent,275.0,debit
+T0019,U001,2026-06-01,Employer,payroll,3442.2,credit
+T0020,U003,2026-06-02,Employer,payroll,1644.71,credit
+T0021,U011,2026-06-09,Employer,payroll,3070.78,credit
+T0022,U022,2026-06-08,Netflix,rent,479.18,debit
+T0023,U016,2026-06-12,Shell,shopping,427.0,debit
+T0024,U014,2026-06-22,Target,subscription,1032.78,debit
+T0025,U021,2026-06-24,Employer,payroll,803.06,credit
+T0026,U011,2026-06-07,Employer,payroll,1743.28,credit
+T0027,U018,2026-06-15,Capital One,rent,317.0,debit
+T0028,U008,2026-06-28,Employer,payroll,2715.65,credit
+T0029,U018,2026-06-18,Employer,payroll,752.94,credit
+T0030,U001,2026-06-28,Employer,payroll,5131.83,credit
+T0031,U008,2026-06-16,Employer,payroll,2532.07,credit
+T0032,U007,2026-06-01,Shell,rent,1986.35,debit
+T0033,U013,2026-06-14,Capital One,groceries,2039.07,debit
+T0034,U023,2026-06-02,Chase,debt_payment,349.01,debit
+T0035,U019,2026-06-02,Employer,payroll,4239.88,credit
+T0036,U002,2026-06-02,Rent,gas,1111.24,debit
+T0037,U017,2026-06-03,Employer,payroll,4756.71,credit
+T0038,U020,2026-06-08,Employer,payroll,3876.06,credit
+T0039,U013,2026-06-19,Employer,payroll,5207.98,credit
+T0040,U008,2026-06-14,Employer,payroll,3596.91,credit
+T0041,U022,2026-06-08,Trader Joes,rent,2057.01,debit
+T0042,U009,2026-06-15,Capital One,subscription,296.62,debit
+T0043,U011,2026-06-20,Employer,payroll,546.58,credit
+T0044,U019,2026-06-07,Employer,payroll,866.3,credit
+T0045,U017,2026-06-08,Amazon,debt_payment,300.08,debit
+T0046,U012,2026-06-20,Capital One,gas,355.47,debit
+T0047,U021,2026-06-18,Employer,payroll,3839.32,credit
+T0048,U010,2026-06-05,Employer,payroll,5194.65,credit
+T0049,U009,2026-06-24,Employer,payroll,4948.56,credit
+T0050,U018,2026-06-20,Employer,payroll,1861.74,credit
+T0051,U007,2026-06-17,Capital One,subscription,455.88,debit
+T0052,U016,2026-06-21,Amazon,shopping,1992.69,debit
+T0053,U014,2026-06-21,Rent,debt_payment,106.55,debit
+T0054,U009,2026-06-18,Employer,payroll,4206.15,credit
+T0055,U023,2026-06-23,Amazon,shopping,1238.39,debit
+T0056,U005,2026-06-19,Employer,payroll,4672.98,credit
+T0057,U018,2026-06-02,Employer,payroll,2648.93,credit
+T0058,U010,2026-06-07,Trader Joes,shopping,1978.77,debit
+T0059,U022,2026-06-12,Employer,payroll,3834.67,credit
+T0060,U025,2026-06-08,Rent,subscription,2142.7,debit
+T0061,U006,2026-06-01,Employer,payroll,4907.08,credit
+T0062,U006,2026-06-09,Chase,groceries,1723.43,debit
+T0063,U006,2026-06-02,Employer,payroll,2412.71,credit
+T0064,U016,2026-06-15,Employer,payroll,1497.86,credit
+T0065,U012,2026-06-01,Chase,rent,1806.97,debit
+T0066,U022,2026-06-09,Employer,payroll,2492.33,credit
+T0067,U003,2026-06-22,Shell,gas,779.01,debit
+T0068,U018,2026-06-06,Capital One,shopping,2066.93,debit
+T0069,U019,2026-06-12,Shell,gas,93.78,debit
+T0070,U024,2026-06-13,Amazon,gas,965.7,debit
+T0071,U019,2026-06-23,Employer,payroll,1773.61,credit
+T0072,U014,2026-06-26,Employer,payroll,3099.6,credit
+T0073,U018,2026-06-03,Employer,payroll,2321.11,credit
+T0074,U022,2026-06-24,Amazon,subscription,1374.71,debit
+T0075,U010,2026-06-23,Shell,debt_payment,1470.5,debit
+T0076,U010,2026-06-22,Employer,payroll,1459.2,credit
+T0077,U013,2026-06-10,Employer,payroll,3577.57,credit
+T0078,U013,2026-06-07,Employer,payroll,2019.37,credit
+T0079,U014,2026-06-17,Chase,groceries,1028.32,debit
+T0080,U016,2026-06-10,Employer,payroll,3794.25,credit
+T0081,U017,2026-06-08,Capital One,rent,214.52,debit
+T0082,U007,2026-06-08,Employer,payroll,622.13,credit
+T0083,U016,2026-06-21,Employer,payroll,2777.08,credit
+T0084,U019,2026-06-13,Employer,payroll,4091.73,credit
+T0085,U016,2026-06-25,Target,subscription,544.33,debit
+T0086,U025,2026-06-08,Employer,payroll,4392.1,credit
+T0087,U006,2026-06-15,Amazon,rent,119.98,debit
+T0088,U005,2026-06-25,Trader Joes,gas,1472.0,debit
+T0089,U015,2026-06-06,Netflix,gas,1828.95,debit
+T0090,U024,2026-06-25,Capital One,rent,995.65,debit
+T0091,U025,2026-06-03,Netflix,debt_payment,1382.58,debit
+T0092,U023,2026-06-18,Trader Joes,debt_payment,523.54,debit
+T0093,U003,2026-06-13,Employer,payroll,1254.15,credit
+T0094,U023,2026-06-03,Employer,payroll,4032.1,credit
+T0095,U014,2026-06-02,Shell,groceries,734.63,debit
+T0096,U007,2026-06-28,Target,gas,862.95,debit
+T0097,U025,2026-06-25,Capital One,debt_payment,1054.59,debit
+T0098,U013,2026-06-16,Chase,subscription,1188.7,debit
+T0099,U008,2026-06-11,Shell,shopping,964.48,debit
+T0100,U022,2026-06-20,Rent,groceries,1595.96,debit
+T0101,U018,2026-06-19,Employer,payroll,5034.64,credit
+T0102,U019,2026-06-14,Employer,payroll,919.74,credit
+T0103,U005,2026-06-11,Shell,debt_payment,407.99,debit
+T0104,U007,2026-06-25,Capital One,groceries,725.79,debit
+T0105,U014,2026-06-24,Target,groceries,1838.45,debit
+T0106,U018,2026-06-12,Employer,payroll,5499.54,credit
+T0107,U008,2026-06-21,Employer,payroll,4406.17,credit
+T0108,U002,2026-06-07,Employer,payroll,5248.06,credit
+T0109,U001,2026-06-16,Employer,payroll,1692.72,credit
+T0110,U022,2026-06-07,Employer,payroll,3319.85,credit
+T0111,U015,2026-06-25,Amazon,rent,1689.51,debit
+T0112,U006,2026-06-19,Capital One,shopping,246.74,debit
+T0113,U022,2026-06-03,Chase,subscription,878.67,debit
+T0114,U019,2026-06-25,Employer,payroll,1009.51,credit
+T0115,U010,2026-06-19,Employer,payroll,4481.14,credit
+T0116,U002,2026-06-03,Trader Joes,subscription,1176.71,debit
+T0117,U017,2026-06-04,Netflix,groceries,37.71,debit
+T0118,U014,2026-06-14,Rent,groceries,1401.93,debit
+T0119,U006,2026-06-15,Netflix,gas,1358.85,debit
+T0120,U014,2026-06-09,Amazon,rent,715.85,debit
+T0121,U015,2026-06-19,Employer,payroll,4252.38,credit
+T0122,U020,2026-06-06,Trader Joes,groceries,746.71,debit
+T0123,U016,2026-06-09,Employer,payroll,2274.12,credit
+T0124,U011,2026-06-18,Capital One,subscription,1937.9,debit
+T0125,U001,2026-06-24,Employer,payroll,928.06,credit
+T0126,U014,2026-06-21,Netflix,rent,1225.84,debit
+T0127,U023,2026-06-10,Amazon,shopping,991.5,debit
+T0128,U008,2026-06-16,Trader Joes,debt_payment,1525.01,debit
+T0129,U018,2026-06-12,Trader Joes,subscription,941.85,debit
+T0130,U023,2026-06-04,Chase,debt_payment,603.31,debit
+T0131,U024,2026-06-24,Employer,payroll,2077.74,credit
+T0132,U018,2026-06-24,Employer,payroll,1457.7,credit
+T0133,U016,2026-06-04,Capital One,gas,1596.84,debit
+T0134,U007,2026-06-01,Capital One,rent,508.19,debit
+T0135,U023,2026-06-02,Employer,payroll,1871.56,credit
+T0136,U018,2026-06-04,Netflix,rent,1537.34,debit
+T0137,U001,2026-06-06,Trader Joes,groceries,1037.98,debit
+T0138,U002,2026-06-27,Amazon,groceries,2070.93,debit
+T0139,U003,2026-06-05,Target,gas,1086.92,debit
+T0140,U005,2026-06-18,Amazon,rent,196.55,debit
+T0141,U025,2026-06-25,Chase,gas,1337.84,debit
+T0142,U017,2026-06-28,Capital One,groceries,996.63,debit
+T0143,U019,2026-06-20,Target,gas,678.78,debit
+T0144,U024,2026-06-07,Employer,payroll,5237.95,credit
+T0145,U021,2026-06-03,Employer,payroll,1823.23,credit
+T0146,U006,2026-06-03,Employer,payroll,1369.07,credit
+T0147,U006,2026-06-23,Employer,payroll,2542.59,credit
+T0148,U020,2026-06-23,Capital One,rent,647.86,debit
+T0149,U010,2026-06-26,Capital One,rent,165.88,debit
+T0150,U021,2026-06-18,Employer,payroll,2625.69,credit
